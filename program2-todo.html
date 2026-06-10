@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic To-Do List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,700;1,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="program2-todo.css">
+</head>
+<body>
+    <a href="../index.html" class="back-link">&larr; Back to Dashboard</a>
+
+    <div class="card">
+        <h2>To-Do List</h2>
+        <p class="desc">Manage your daily tasks with interactive completions and deletions.</p>
+        
+        <form id="todo-form" class="todo-form">
+            <input type="text" id="todo-input" placeholder="What needs to be done?" autocomplete="off" required>
+            <button type="submit" class="btn-add">&plus;</button>
+        </form>
+
+        <div id="empty-state" class="empty-state">
+            <p>All done! Take a break.</p>
+        </div>
+
+        <ul id="todo-list" class="todo-list"></ul>
+
+        <div class="footer-stats" id="todo-stats">
+            <span id="items-left">0 items remaining</span>
+        </div>
+    </div>
+
+    <script src="program2-todo.js"></script>
+</body>
+</html>

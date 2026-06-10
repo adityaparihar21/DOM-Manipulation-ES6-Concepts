@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme Toggle (Dark/Light Mode)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,700;1,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="program3-theme-toggle.css">
+</head>
+<body>
+    <a href="../index.html" class="back-link">&larr; Back to Dashboard</a>
+
+    <div class="settings-container">
+        <h1>Settings</h1>
+        
+        <div class="profile-section">
+            <div class="profile-avatar">AP</div>
+            <div class="profile-info">
+                <h2>Aditya Parihar</h2>
+                <p>Apple ID, iCloud, Media & Purchases</p>
+            </div>
+            <div class="chevron">&rsaquo;</div>
+        </div>
+
+        <div class="settings-group">
+            <div class="settings-row">
+                <div class="row-left">
+                    <span>Airplane Mode</span>
+                </div>
+                <label class="ios-switch">
+                    <input type="checkbox" id="airplane-toggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            
+            <div class="settings-row">
+                <div class="row-left">
+                    <span>Wi-Fi</span>
+                </div>
+                <div class="row-right">
+                    <span class="value-text">Connected</span>
+                    <div class="chevron">&rsaquo;</div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <div class="row-left">
+                    <span>Bluetooth</span>
+                </div>
+                <div class="row-right">
+                    <span class="value-text">On</span>
+                    <div class="chevron">&rsaquo;</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="settings-group">
+            <div class="settings-row">
+                <div class="row-left">
+                    <span>Dark Mode</span>
+                </div>
+                <label class="ios-switch">
+                    <input type="checkbox" id="theme-toggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <div class="settings-group">
+            <div class="settings-row">
+                <div class="row-left">
+                    <span>Notifications</span>
+                </div>
+                <div class="row-right">
+                    <div class="chevron">&rsaquo;</div>
+                </div>
+            </div>
+
+            <div class="settings-row">
+                <div class="row-left">
+                    <span>Sounds & Haptics</span>
+                </div>
+                <div class="row-right">
+                    <div class="chevron">&rsaquo;</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="program3-theme-toggle.js"></script>
+</body>
+</html>
